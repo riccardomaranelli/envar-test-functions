@@ -1,0 +1,9 @@
+# generated results
+outputs/
+
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+desktop.ini
